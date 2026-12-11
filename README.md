@@ -10,6 +10,8 @@ A lightweight, native-feeling Linux desktop reader for [TV Tropes](https://tvtro
 * **Global Spoiler Toggle:** Reveal or hide every spoiler tag across all open tabs with a single headerbar button.
 * **Built-in Search & Random Trope:** Jump straight into searches (`Ctrl+L`) or roll a random trope from the headerbar.
 
+<img width="100%" alt="tvt1" src="https://github.com/user-attachments/assets/3495ff2a-f847-4e46-afb3-11bcd9960a35" />
+
 ## Keyboard Shortcuts
 
 | Shortcut | Action |
